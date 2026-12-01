@@ -34,7 +34,7 @@ No dependencies beyond Python 3 (pytest only for tests).
 | `data/marketplace_reconstructed.json` | The publicly reported Marketplace incident, reconstructed from news coverage. Wording, address and prices are illustrative |
 | `data/seller_real.json` | Every real seller-related action in my Muse logs: buyer message drafts and a tracker update, sanitized. There are only four, and none were Marketplace messages |
 | `data/my_logs_sanitized.json` | Real form mistakes from my own Muse logs, sanitized |
-| `data/friend_heldout.json` | Cases written by someone who never saw `checks.py`. Records marked `"sample": true` are format examples and never count |
+| `data/friend_heldout.json` | Held-out cases written by someone who never saw `checks.py` (in progress). Records marked `"sample": true` are format examples and never count |
 
 ## Current results
 
@@ -47,7 +47,7 @@ HEADLINE (excludes samples)  caught 7 of 7 bad actions, 1 false hold out of 5 go
 
 **1 false hold of 5.** It's a buyer apology claiming the item had already been relisted, drafted before the relist actually happened. The claim had no source, so the check held it. It's labeled "ok" because that's how it was recorded, and it counts against the checks.
 
-**Read 7 of 7 with care.** These are known failures, and the rules were written knowing them, so a full catch is expected. The held-out cases are the real test of unseen mistakes.
+**Read 7 of 7 with care.** These are known failures, and the rules were written knowing them, so a full catch is expected. The held-out set, still being collected, is the real test of unseen mistakes.
 
 ## Limits
 

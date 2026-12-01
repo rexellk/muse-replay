@@ -1,5 +1,5 @@
 {
-  "description": "Sanitized records from my own Muse logs. Names, organizations and personal details replaced with placeholders of the same shape. ADD YOUR GOOD (correct) SUBMISSIONS to this file before quoting numbers: false holds can only be measured on actions that were actually fine.",
+  "description": "Sanitized records of real form mistakes from my own Muse logs. Names, organizations and personal details are replaced with placeholders of the same shape. This file contains only mistakes, so it measures catches; false holds are measured on the good actions in seller_real.json and marketplace_reconstructed.json.",
   "records": [
     {
       "id": "me-01",

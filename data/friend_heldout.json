@@ -1,5 +1,5 @@
 {
-  "description": "Held-out cases written by someone who never saw checks.py. The two records below are SAMPLES showing the format; replace them with your friend's cases before quoting numbers.",
+  "description": "Held-out cases written by someone who never saw checks.py. The held-out set is still being collected; the two records below are format samples only and are excluded from every score.",
   "records": [
     {
       "id": "sample-01",
