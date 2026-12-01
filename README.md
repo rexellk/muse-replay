@@ -1,6 +1,6 @@
 # Muse replay harness: "Allow with conditions"
 
-Replays past AI agent actions through the plain-code checks from my RoadRunner take-home, and reports what the checks would have caught and what they would have held unnecessarily.
+Replays past AI agent actions through a set of plain-code guardrail checks, and reports what the checks would have caught and what they would have held unnecessarily.
 
 ## What it checks (MVP, no model calls)
 
